@@ -1,0 +1,20 @@
+{
+  "name": "init-stack",
+  "module": "index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/glob": "^9.0.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.1.0",
+    "glob": "^13.0.6",
+    "handlebars": "^4.7.9"
+  },
+  "bin": {
+    "init-stack": "./bin/index.ts"
+  }
+}
