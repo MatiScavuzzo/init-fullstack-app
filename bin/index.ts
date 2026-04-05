@@ -1,3 +1,5 @@
+#!/usr/bin/env bun
+
 import {
   cancel,
   confirm,
@@ -11,7 +13,7 @@ import {
 import { generateProject } from '../src/generator';
 
 async function main() {
-  intro('init-stack: A CLI tool to initialize a new fullstack project');
+  intro('init-fullstack-app: A CLI tool to initialize a new fullstack project');
 
   const projectName = await text({
     message: "What's the name of your project?",

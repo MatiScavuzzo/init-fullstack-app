@@ -1,18 +1,18 @@
-# init-stack
+# init-fullstack-app
 
 A CLI tool to scaffold a full-stack project with NestJS (backend) and Next.js (frontend) in seconds.
 
 ## Usage
 
 ```bash
-npx init-stack
+npx init-fullstack-app
 ```
 
 Or install globally:
 
 ```bash
-npm install -g init-stack
-init-stack
+npm install -g init-fullstack-app
+init-fullstack-app
 ```
 
 ## What it generates
@@ -26,16 +26,16 @@ The CLI walks you through a set of prompts and generates a ready-to-use project 
 
 ### Optional extras
 
-| Option | What it adds |
-|---|---|
-| Auth | JWT authentication with Passport.js (NestJS) |
+| Option | What it adds                                                 |
+| ------ | ------------------------------------------------------------ |
+| Auth   | JWT authentication with Passport.js (NestJS)                 |
 | Docker | `docker-compose.yml` + `Dockerfile` for backend and frontend |
-| Lint | ESLint (flat config, v9) + Prettier for both repos |
+| Lint   | ESLint (flat config, v9) + Prettier for both repos           |
 
 ## Example
 
 ```
-init-stack: A CLI tool to initialize a new fullstack project
+init-fullstack-app: A CLI tool to initialize a new fullstack project
 
 ✔ What's the name of your project? › my-app
 ✔ Choose the project structure › Monorepo

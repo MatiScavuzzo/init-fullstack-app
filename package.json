@@ -1,5 +1,26 @@
 {
-  "name": "init-stack",
+  "name": "init-fullstack-app",
+  "version": "0.1.0",
+  "description": "A CLI tool to initialize a fullstack application with a predefined structure and configurations.",
+  "author": "Mati Scavuzzo",
+  "license": "MIT",
+  "keywords": [
+    "cli",
+    "nestjs",
+    "nextjs",
+    "scaffold",
+    "fullstack",
+    "typescript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MatiScavuzzo/init-fullstack-app.git"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "templates/"
+  ],
   "module": "index.ts",
   "type": "module",
   "devDependencies": {
@@ -15,6 +36,6 @@
     "handlebars": "^4.7.9"
   },
   "bin": {
-    "init-stack": "./bin/index.ts"
+    "init-fullstack-app": "./bin/index.ts"
   }
 }
